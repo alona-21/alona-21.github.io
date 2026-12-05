@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -37,7 +38,35 @@ article{padding:0;transition:transform .25s,box-shadow .25s}article:hover{transf
 .title{font-size:1.15rem;font-weight:600}.more-link{font-weight:600}
 .js .reveal{opacity:0;transform:translateY(36px);transition:opacity .7s,transform .7s}.js .reveal.show{opacity:1;transform:none}
 @media(max-width:600px){.hero{padding:48px 0}.hero>img{grid-column:1;grid-row:auto;margin:20px 0}.links{flex-direction:column}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+
+/* Hero entrance animations */
+@keyframes heroTextIn{
+  from{opacity:0;transform:translateY(24px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes heroPhotoIn{
+  from{opacity:0;transform:translateY(20px) scale(.92)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+@keyframes heroFloat{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-7px)}
+}
+.hero h1{
+  animation:heroTextIn .8s ease-out both;
+}
+.hero .more{
+  animation:heroTextIn .8s ease-out .2s both;
+}
+.hero>img{
+  animation:heroPhotoIn .9s ease-out .15s both,heroFloat 4s ease-in-out 1.1s infinite;
+}
+
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+
 .hero h1{grid-column:1;grid-row:1;align-self:end;margin-bottom:12px}.more{grid-column:1;grid-row:2;align-self:start}.hero>img{grid-row:1/span 2}
 @media(max-width:600px){.hero h1,.more,.hero>img{grid-column:1;grid-row:auto}}
 </style>
@@ -50,7 +79,7 @@ article{padding:0;transition:transform .25s,box-shadow .25s}article:hover{transf
 <div class="more">
 <p>Final-year BSIT student at Bicol University Polangui, interested in data analytics and software development.</p>
 <div class="links">
-<a href="resume.pdf" download="Alona_Odono_Resume.pdf"><span aria-hidden="true">📄</span>Resume</a>
+<a href="resume.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span>Resume</a>
 <a href="https://github.com/alona-21" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/github/0c1f24" alt="">GitHub</a>
 <a href="mailto:alonaodono21@gmail.com"><img src="https://cdn.simpleicons.org/gmail" alt="">alonaodono21@gmail.com</a>
 </div>
