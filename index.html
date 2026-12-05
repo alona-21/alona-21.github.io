@@ -4,53 +4,62 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Alona Odoño | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;font:16px/1.6 system-ui,Arial,sans-serif;color:#1d2430;background:#f7f8fa}
-main{max-width:760px;margin:auto;padding:40px 16px}
-header{display:flex;align-items:center;gap:18px}header img{width:96px;height:96px;border-radius:50%;object-fit:cover;flex-shrink:0}h1{margin:0;font-size:2rem}h2{margin-top:36px;border-bottom:2px solid #1d2430}
-article{background:#fff;border:1px solid #dde1e7;border-radius:8px;padding:16px 20px;margin:14px 0}
-h3{margin:0}.tech{color:#586273;font-size:.9rem;margin:2px 0}a{color:#0b4f9c;overflow-wrap:anywhere}
-body{background:linear-gradient(180deg,#eef2ff,#fdf2f8 50%,#ecfeff)}
-header{background:linear-gradient(120deg,#4f46e5,#db2777);color:#fff;padding:24px;border-radius:18px}
-header img{border:4px solid #fff;background:#fff}
-h2{color:#4338ca;border-bottom-color:#db2777}
-article{border-left:6px solid #4f46e5;border-radius:14px;box-shadow:0 4px 14px #4f46e51a}
-article:nth-of-type(2){border-left-color:#db2777}article:nth-of-type(3){border-left-color:#0891b2}
-a{color:#4338ca}.tech{color:#be185d;font-weight:600}
-.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;padding:0;list-style:none}
-.skills li{background:#fff;border-radius:14px;padding:14px 8px;text-align:center;font-weight:600;border-bottom:4px solid #4f46e5}
-.skills li:nth-child(3n+2){border-bottom-color:#db2777}.skills li:nth-child(3n){border-bottom-color:#0891b2}
-.skills span{display:block;font-size:2rem}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;color:#0c1f24;background:#fff}
+.top{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E"),radial-gradient(ellipse at 75% 0,#2fe0f0 0,transparent 55%),radial-gradient(ellipse at 100% 25%,#45c4ec 0,transparent 50%),radial-gradient(ellipse at 0 100%,#a9b8e8 0,transparent 60%),#f4f8fa}
+.wrap{max-width:900px;margin:auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:22px 0}
+nav a{text-decoration:none;color:inherit;margin-right:18px;font-size:.9rem}
+.btn{display:inline-block;border:1px solid #0c1f24;border-radius:999px;padding:10px 26px;text-decoration:none;color:#0c1f24;font-size:.9rem;font-weight:500;margin:0 8px 8px 0}
+nav .btn{margin:0}.btn.dark{background:#0c1f24;color:#fff}.btn:hover{background:#0c1f24;color:#fff}
+.hero{display:flex;align-items:center;gap:32px;padding:40px 0 72px}
+.hero img{width:190px;height:190px;border-radius:50%;object-fit:cover;background:#fff;border:5px solid #fff;flex-shrink:0}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.1;font-weight:500;letter-spacing:-.02em;margin:0 0 16px}
+h2{font-size:1.8rem;font-weight:500;margin:56px 0 18px}h3{margin:0;font-weight:600}
+article{border:1px solid #d8e4e8;border-radius:20px;padding:24px;margin:16px 0}
+.tech{color:#51686f;font-size:.9rem;margin:4px 0}a{color:#0c1f24;overflow-wrap:anywhere}
+article .btn{margin:0}
 .badges{display:flex;flex-wrap:wrap;gap:8px}.badges img{height:32px;max-width:100%}
+@media(max-width:600px){.hero{flex-direction:column-reverse;align-items:flex-start}.hero img{width:140px;height:140px}}
 </style>
 </head>
 <body>
-<main>
-<header><img src="photo.jpg" alt="Photo of Alona Odoño" width="96" height="96"><h1>Alona Odoño</h1></header>
+<div class="top"><div class="wrap">
+<nav><strong>Alona Odoño</strong><span><a href="#projects">Projects</a><a href="#skills">Skills</a></span><a class="btn" href="mailto:alonaodono21@gmail.com">Email me</a></nav>
+<header class="hero">
+<div>
+<h1>Turning data and ideas into working solutions</h1>
 <p>Final-year BSIT student at Bicol University Polangui, interested in data analytics and software development.</p>
-<p><a href="mailto:alonaodono21@gmail.com">alonaodono21@gmail.com</a> · <a href="https://github.com/alona-21">GitHub</a></p>
-
-<h2>Projects</h2>
+<a class="btn dark" href="#projects">See my projects →</a><a class="btn" href="https://github.com/alona-21">GitHub</a>
+</div>
+<img src="photo.jpg" alt="Photo of Alona Odoño">
+</header>
+</div></div>
+<main class="wrap">
+<h2 id="projects">Projects</h2>
 <article>
 <h3>MediScan (Capstone Project)</h3>
 <p class="tech">Flutter, Dart, Supabase, ML Kit</p>
 <p>An AI-based expiry monitoring system that helps pharmacies track medicine expiry, with camera text recognition, barcode scanning and daily email alerts.</p>
-<p><a href="https://mediscan.space">Visit website</a></p>
+<p><a href="https://mediscan.space" class="btn dark">Visit website →</a></p>
 </article>
 <article>
 <h3>Financial Transactions Fraud Dashboard</h3>
 <p class="tech">PostgreSQL, Power BI, DAX</p>
 <p>A two-page dashboard on 5.35 million card transactions, built with aggregated SQL views and DAX measures.</p>
-<p><a href="https://github.com/alona-21/financial-fraud-dashboard">View project</a></p>
+<p><a href="https://github.com/alona-21/financial-fraud-dashboard" class="btn dark">View project →</a></p>
 </article>
 <article>
 <h3>Telecom Customer Churn Prediction</h3>
 <p class="tech">Python, pandas, XGBoost, Google Colab</p>
 <p>An XGBoost churn model trained on 70,000 customers and tested on 30,000 (AUC 0.69, accuracy 63.6%).</p>
-<p><a href="https://github.com/alona-21/telecom-customer-churn-prediction">View project</a></p>
+<p><a href="https://github.com/alona-21/telecom-customer-churn-prediction" class="btn dark">View project →</a></p>
 </article>
 
-<h2>Skills</h2>
+<h2 id="skills">Skills</h2>
 <div class="badges">
 <img src="https://img.shields.io/badge/SQL-4F46E5?style=for-the-badge" alt="SQL">
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
@@ -70,5 +79,6 @@ a{color:#4338ca}.tech{color:#be185d;font-weight:600}
 <p><strong>BS Information Technology</strong>, Bicol University Polangui (Aug 2023 - Present)<br>
 <strong>GCI World 2026</strong>, University of Tokyo, Matsuo-Iwasawa Laboratory (Sept 2026 - Present)</p>
 </main>
+<footer class="wrap" style="padding-top:40px;padding-bottom:40px"><a href="mailto:alonaodono21@gmail.com">alonaodono21@gmail.com</a></footer>
 </body>
 </html>
