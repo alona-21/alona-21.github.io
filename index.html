@@ -67,12 +67,16 @@ article{padding:0;transition:transform .25s,box-shadow .25s}article:hover{transf
   .js .reveal{opacity:1;transform:none}
 }
 
-.hero h1{grid-column:1;grid-row:1;align-self:end;margin-bottom:12px}.more{grid-column:1;grid-row:2;align-self:start}.hero>img{grid-row:1/span 2}
+.hero h1{grid-column:1;grid-row:1;align-self:end;margin-bottom:12px}
+.more{grid-column:1;grid-row:2;align-self:start}
+.hero>img{grid-row:1/span 2}
 @media(max-width:600px){.hero h1,.more,.hero>img{grid-column:1;grid-row:auto}}
 </style>
 </head>
+
 <body>
-<div class="top"><div class="wrap">
+<div class="top">
+<div class="wrap">
 <header class="hero">
 <h1>Hi, I'm Alona!</h1>
 <img src="photo.jpg" alt="Photo of Alona Odoño">
@@ -85,16 +89,49 @@ article{padding:0;transition:transform .25s,box-shadow .25s}article:hover{transf
 </div>
 </div>
 </header>
+</div>
+</div>
 
-</div></div>
 <main class="wrap">
+
 <h2 id="projects" class="reveal">Projects</h2>
-<article class="reveal"><a class="card" href="https://github.com/alona-21/mediscan" target="_blank" rel="noopener">
-<span class="title">MediScan (Capstone Project)</span><span class="tech">Flutter, Dart, Supabase, ML Kit, Gemini</span><span>An AI-based expiry monitoring system that helps pharmacies track medicine expiry, with camera text recognition, barcode scanning and daily email alerts.</span><span class="more-link">View project →</span></a></article>
-<article class="reveal"><a class="card" href="https://github.com/alona-21/financial-fraud-dashboard" target="_blank" rel="noopener">
-<span class="title">Financial Transactions Fraud Dashboard</span><span class="tech">PostgreSQL, Power BI, DAX</span><span>A two-page dashboard on 5.35 million card transactions, built with aggregated SQL views and DAX measures.</span><span class="more-link">View project →</span></a></article>
-<article class="reveal"><a class="card" href="https://github.com/alona-21/telecom-customer-churn-prediction" target="_blank" rel="noopener">
-<span class="title">Telecom Customer Churn Prediction</span><span class="tech">Python, pandas, XGBoost, Google Colab</span><span>An XGBoost churn model trained on 70,000 customers and tested on 30,000 (AUC 0.69, accuracy 63.6%).</span><span class="more-link">View project →</span></a></article>
+
+<article class="reveal">
+<a class="card" href="https://github.com/alona-21/mediscan" target="_blank" rel="noopener">
+<span class="title">MediScan (Capstone Project)</span>
+<span class="tech">Flutter, Dart, Supabase, ML Kit, Gemini</span>
+<span>An AI-based expiry monitoring system that helps pharmacies track medicine expiry, with camera text recognition, barcode scanning and daily email alerts.</span>
+<span class="more-link">View project →</span>
+</a>
+</article>
+
+<article class="reveal">
+<a class="card" href="https://github.com/alona-21/financial-fraud-dashboard" target="_blank" rel="noopener">
+<span class="title">Financial Transactions Fraud Dashboard</span>
+<span class="tech">PostgreSQL, Power BI, DAX</span>
+<span>A two-page dashboard on 5.35 million card transactions, built with aggregated SQL views and DAX measures.</span>
+<span class="more-link">View project →</span>
+</a>
+</article>
+
+<article class="reveal">
+<a class="card" href="https://github.com/alona-21/telecom-customer-churn-prediction" target="_blank" rel="noopener">
+<span class="title">Telecom Customer Churn Prediction</span>
+<span class="tech">Python, pandas, XGBoost, Google Colab</span>
+<span>An XGBoost churn model trained on 70,000 customers and tested on 30,000 (AUC 0.69, accuracy 63.6%).</span>
+<span class="more-link">View project →</span>
+</a>
+</article>
+
+<!-- NEW PROJECT: PROFOLIO -->
+<article class="reveal">
+<a class="card" href="https://github.com/Loona0121/final-project-ProFolio" target="_blank" rel="noopener">
+<span class="title">ProFolio – Professional Portfolio Platform</span>
+<span class="tech">HTML, CSS, JavaScript, Bootstrap, PHP</span>
+<span>A collaborative web development project featuring a platform where users can showcase their skills, work experience, certifications, and professional background. Served as the GitHub Manager, handling repository management and project collaboration.</span>
+<span class="more-link">View project →</span>
+</a>
+</article>
 
 <h2 id="skills" class="reveal">Skills</h2>
 <div class="badges reveal">
@@ -113,13 +150,24 @@ article{padding:0;transition:transform .25s,box-shadow .25s}article:hover{transf
 </div>
 
 <h2 class="reveal">Education and Training</h2>
-<p class="reveal"><strong>BS Information Technology</strong>, Bicol University Polangui (Aug 2023 - Present)<br>
-<strong>GCI World 2026</strong>, University of Tokyo, Matsuo-Iwasawa Laboratory (Sept 2026 - Present)</p>
+<p class="reveal">
+<strong>BS Information Technology</strong>, Bicol University Polangui (Aug 2023 - Present)<br>
+<strong>GCI World 2026</strong>, University of Tokyo, Matsuo-Iwasawa Laboratory (Sept 2026 - Present)
+</p>
+
 </main>
+
 <script>
-if('IntersectionObserver' in window){document.documentElement.classList.add('js');
-const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');o.unobserve(e.target)}}),{threshold:.1});
-document.querySelectorAll('.reveal').forEach(e=>o.observe(e))}
+if('IntersectionObserver' in window){
+document.documentElement.classList.add('js');
+const o=new IntersectionObserver(es=>es.forEach(e=>{
+if(e.isIntersecting){
+e.target.classList.add('show');
+o.unobserve(e.target)
+}
+}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(e=>o.observe(e))
+}
 </script>
 </body>
 </html>
