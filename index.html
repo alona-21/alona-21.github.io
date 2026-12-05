@@ -24,43 +24,51 @@ article{border:1px solid #d8e4e8;border-radius:20px;padding:24px;margin:16px 0}
 article .btn{margin:0}
 .badges{display:flex;flex-wrap:wrap;gap:8px}.badges img{height:32px;max-width:100%}
 @media(max-width:600px){.hero{flex-direction:column-reverse;align-items:flex-start}.hero img{width:140px;height:140px}}
+.hero{display:grid;grid-template-columns:1fr auto;column-gap:32px;align-items:center;padding:64px 0 72px}
+.name{grid-column:1/-1;font-size:1.25rem;font-weight:600;margin:0 0 12px}
+.hero h1{margin:0}.hero img{grid-column:2;grid-row:2}.more{grid-column:1/-1}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.hero img{grid-column:1;grid-row:auto;margin-top:20px}}
+main{padding-bottom:56px}
+.hero{padding:80px 0}.hero>img{grid-column:2;grid-row:1}
+.links{display:flex;flex-wrap:wrap;gap:12px 28px}.links a{display:inline-flex;align-items:center;gap:8px;font-weight:500;text-decoration:none;transition:transform .2s}
+.links a:hover{transform:translateY(-3px);text-decoration:underline}.hero .links img{margin:0;width:22px;height:22px;border:0;border-radius:0;background:none}
+article{padding:0;transition:transform .25s,box-shadow .25s}article:hover{transform:translateY(-4px);box-shadow:0 12px 28px #0c1f241a}
+.card{display:flex;flex-direction:column;gap:8px;width:100%;padding:24px;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;border-radius:20px;text-decoration:none}
+.title{font-size:1.15rem;font-weight:600}.more-link{font-weight:600}
+.js .reveal{opacity:0;transform:translateY(36px);transition:opacity .7s,transform .7s}.js .reveal.show{opacity:1;transform:none}
+@media(max-width:600px){.hero{padding:48px 0}.hero>img{grid-column:1;grid-row:auto;margin:20px 0}.links{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+.hero h1{grid-column:1;grid-row:1;align-self:end;margin-bottom:12px}.more{grid-column:1;grid-row:2;align-self:start}.hero>img{grid-row:1/span 2}
+@media(max-width:600px){.hero h1,.more,.hero>img{grid-column:1;grid-row:auto}}
 </style>
 </head>
 <body>
 <div class="top"><div class="wrap">
-<nav><strong>Alona Odoño</strong><span><a href="#projects">Projects</a><a href="#skills">Skills</a></span><a class="btn" href="mailto:alonaodono21@gmail.com">Email me</a></nav>
 <header class="hero">
-<div>
-<h1>Turning data and ideas into working solutions</h1>
-<p>Final-year BSIT student at Bicol University Polangui, interested in data analytics and software development.</p>
-<a class="btn dark" href="#projects">See my projects →</a><a class="btn" href="https://github.com/alona-21">GitHub</a>
-</div>
+<h1>Hi, I'm Alona!</h1>
 <img src="photo.jpg" alt="Photo of Alona Odoño">
+<div class="more">
+<p>Final-year BSIT student at Bicol University Polangui, interested in data analytics and software development.</p>
+<div class="links">
+<a href="resume.pdf" download="Alona_Odono_Resume.pdf"><span aria-hidden="true">📄</span>Resume</a>
+<a href="https://github.com/alona-21" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/github/0c1f24" alt="">GitHub</a>
+<a href="mailto:alonaodono21@gmail.com"><img src="https://cdn.simpleicons.org/gmail" alt="">alonaodono21@gmail.com</a>
+</div>
+</div>
 </header>
+
 </div></div>
 <main class="wrap">
-<h2 id="projects">Projects</h2>
-<article>
-<h3>MediScan (Capstone Project)</h3>
-<p class="tech">Flutter, Dart, Supabase, ML Kit</p>
-<p>An AI-based expiry monitoring system that helps pharmacies track medicine expiry, with camera text recognition, barcode scanning and daily email alerts.</p>
-<p><a href="https://mediscan.space" class="btn dark">Visit website →</a></p>
-</article>
-<article>
-<h3>Financial Transactions Fraud Dashboard</h3>
-<p class="tech">PostgreSQL, Power BI, DAX</p>
-<p>A two-page dashboard on 5.35 million card transactions, built with aggregated SQL views and DAX measures.</p>
-<p><a href="https://github.com/alona-21/financial-fraud-dashboard" class="btn dark">View project →</a></p>
-</article>
-<article>
-<h3>Telecom Customer Churn Prediction</h3>
-<p class="tech">Python, pandas, XGBoost, Google Colab</p>
-<p>An XGBoost churn model trained on 70,000 customers and tested on 30,000 (AUC 0.69, accuracy 63.6%).</p>
-<p><a href="https://github.com/alona-21/telecom-customer-churn-prediction" class="btn dark">View project →</a></p>
-</article>
+<h2 id="projects" class="reveal">Projects</h2>
+<article class="reveal"><a class="card" href="https://mediscan.space" target="_blank" rel="noopener">
+<span class="title">MediScan (Capstone Project)</span><span class="tech">Flutter, Dart, Supabase, ML Kit, Gemini</span><span>An AI-based expiry monitoring system that helps pharmacies track medicine expiry, with camera text recognition, barcode scanning and daily email alerts.</span><span class="more-link">Visit website →</span></a></article>
+<article class="reveal"><a class="card" href="https://github.com/alona-21/financial-fraud-dashboard" target="_blank" rel="noopener">
+<span class="title">Financial Transactions Fraud Dashboard</span><span class="tech">PostgreSQL, Power BI, DAX</span><span>A two-page dashboard on 5.35 million card transactions, built with aggregated SQL views and DAX measures.</span><span class="more-link">View on GitHub →</span></a></article>
+<article class="reveal"><a class="card" href="https://github.com/alona-21/telecom-customer-churn-prediction" target="_blank" rel="noopener">
+<span class="title">Telecom Customer Churn Prediction</span><span class="tech">Python, pandas, XGBoost, Google Colab</span><span>An XGBoost churn model trained on 70,000 customers and tested on 30,000 (AUC 0.69, accuracy 63.6%).</span><span class="more-link">View on GitHub →</span></a></article>
 
-<h2 id="skills">Skills</h2>
-<div class="badges">
+<h2 id="skills" class="reveal">Skills</h2>
+<div class="badges reveal">
 <img src="https://img.shields.io/badge/SQL-4F46E5?style=for-the-badge" alt="SQL">
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
 <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge" alt="Microsoft SQL Server">
@@ -75,10 +83,14 @@ article .btn{margin:0}
 <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
 </div>
 
-<h2>Education and Training</h2>
-<p><strong>BS Information Technology</strong>, Bicol University Polangui (Aug 2023 - Present)<br>
+<h2 class="reveal">Education and Training</h2>
+<p class="reveal"><strong>BS Information Technology</strong>, Bicol University Polangui (Aug 2023 - Present)<br>
 <strong>GCI World 2026</strong>, University of Tokyo, Matsuo-Iwasawa Laboratory (Sept 2026 - Present)</p>
 </main>
-<footer class="wrap" style="padding-top:40px;padding-bottom:40px"><a href="mailto:alonaodono21@gmail.com">alonaodono21@gmail.com</a></footer>
+<script>
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');o.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(e=>o.observe(e))}
+</script>
 </body>
 </html>
